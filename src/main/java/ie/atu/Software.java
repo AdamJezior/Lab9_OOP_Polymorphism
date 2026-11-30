@@ -1,0 +1,20 @@
+package ie.atu;
+
+public class Software extends Product{
+    private String licenceType;
+
+    public Software(String name, double price, String licenceType) {
+        super(name, price);
+        this.licenceType = licenceType;
+    }
+
+    public String getLicenceType() {
+        return licenceType;
+    }
+
+    @Override
+    public String toString() {
+        return "licenceType='" + licenceType + '\'';
+    }
+
+}
