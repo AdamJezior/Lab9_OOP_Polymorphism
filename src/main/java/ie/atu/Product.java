@@ -25,7 +25,6 @@ public class Product {
     @Override
     public String toString() {
         return  "name='" + name + '\'' +
-                ", price=" + price +
-                '}';
+                ", price=" + price;
     }
 }
