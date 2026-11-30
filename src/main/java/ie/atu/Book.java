@@ -14,6 +14,7 @@ public class Book extends Product {
 
     @Override
     public String toString() {
-        return "author='" + author + '\'';
+        return super.toString() + " | Author: " + author;
     }
+
 }
