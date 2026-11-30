@@ -10,6 +10,7 @@ public class Main {
         products.add(new Product("Notebook", 10.00));
         for (Product product : products) {
             System.out.println(product);
+            System.out.printf("Final price: %.2f%n", product.calculatePrice());
         }
     }
 }
